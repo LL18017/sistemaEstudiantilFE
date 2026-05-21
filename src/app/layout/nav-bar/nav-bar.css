@@ -1,0 +1,22 @@
+.navbar {
+  display: flex;
+  align-items: center;
+}
+
+/* Empuja elementos a la derecha */
+.spacer {
+  flex: 1 1 auto;
+}
+
+/* Título */
+.title {
+  margin-left: 10px;
+  font-weight: 600;
+}
+
+/* Botones con ícono + texto */
+button[mat-button] {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}

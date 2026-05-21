@@ -1,0 +1,16 @@
+<div class="min-h-screen flex items-center justify-center bg-gray-100 p-4">
+  <mat-card class="max-w-md w-full text-center shadow-xl rounded-2xl p-6">
+    <div class="flex justify-center mb-4">
+      <mat-icon class="text-red-500 w-auto h-auto"> lock </mat-icon>
+    </div>
+
+    <h1 class="text-3xl font-bold mb-2">Acceso denegado</h1>
+
+    <p class="text-gray-600 mb-6">No tienes permisos para acceder a esta página.</p>
+
+    <button mat-raised-button color="primary" (click)="loadDashboard()" class="w-full">
+      <mat-icon>dashboard</mat-icon>
+      Ir al Dashboard
+    </button>
+  </mat-card>
+</div>

@@ -10,7 +10,7 @@
   },
   "include": [
     "src/**/*.ts"
-  ],
+, "src/app/routes/.routes.ts"  ],
   "exclude": [
     "src/**/*.spec.ts"
   ]

@@ -1,0 +1,97 @@
+Reset
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* Contenedor principal */
+.container {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center; /* centrado horizontal */
+  align-items: center; /* centrado vertical */
+  gap: 16px;
+  /* background: #f5f5f5; */
+}
+.btn-container {
+  width: 100%;
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+}
+
+/* Card */
+.example-card {
+  width: 90%;
+  max-width: 380px;
+  border-radius: 16px;
+  overflow: hidden; /* importante para que el header no se salga */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Header (card + tabs comparten estilo) */
+.head,
+::ng-deep .mat-mdc-tab-header {
+  /* background: linear-gradient(90deg, rgb(30, 58, 138) 0%, rgb(59, 130, 246) 100%); */
+}
+
+::ng-deep .mat-mdc-tab-header span {
+  color: white;
+}
+
+/* Header contenido */
+.header-content {
+  width: 100%;
+  text-align: center;
+  padding: 16px;
+}
+
+/* Títulos */
+mat-card-title {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+mat-card-subtitle {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* Formulario */
+.form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px; /* mejor que margins */
+  width: 100%;
+  padding: 20px 0;
+}
+
+/* Inputs */
+.full-width {
+  width: 90%;
+}
+
+/* Botón */
+.btn {
+  width: 90%;
+  max-width: 220px;
+}
+
+/* Tabs texto */
+::ng-deep .mat-mdc-tab .mdc-tab__text-label {
+  /* color: white; */
+}
+
+/* Tab activo */
+::ng-deep .mat-mdc-tab.mdc-tab--active .mdc-tab__text-label {
+  font-weight: bold;
+}
+
+/* Indicador */
+::ng-deep .mat-mdc-tab-indicator .mdc-tab-indicator__content--underline {
+
+}
+

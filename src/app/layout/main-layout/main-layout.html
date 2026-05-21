@@ -1,0 +1,18 @@
+<mat-sidenav-container class="h-screen">
+  <mat-sidenav
+    [opened]="sidebarOpened()"
+    mode="side"
+    class="rounded-none !bg-red-700/5 border-r !border-black-800"
+  >
+    <app-custom-side-nav (menuClick)="toggleSidebar()"></app-custom-side-nav>
+  </mat-sidenav>
+
+  <mat-sidenav-content>
+    <app-header (menuClick)="toggleSidebar()"></app-header>
+    <main class="p-4">
+      <router-outlet></router-outlet>
+    </main>
+
+    <footer>footer</footer>
+  </mat-sidenav-content>
+</mat-sidenav-container>
