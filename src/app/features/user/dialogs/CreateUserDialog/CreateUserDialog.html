@@ -1,0 +1,35 @@
+<h2 mat-dialog-title>Crear Usuario</h2>
+<mat-dialog-content class="flex flex-col gap-3">
+  <mat-form-field class="w-full">
+    <mat-label>Nombre</mat-label>
+    <input matInput [value]="name()" (input)="name.set($any($event.target).value)" />
+  </mat-form-field>
+  <mat-form-field class="w-full">
+    <mat-label>Correo</mat-label>
+    <input type="email" matInput [value]="email()" (input)="email.set($any($event.target).value)" />
+  </mat-form-field>
+  <mat-form-field class="w-full">
+    <mat-label>Contraseña</mat-label>
+    <input
+      type="password"
+      matInput
+      [value]="password()"
+      (input)="password.set($any($event.target).value)"
+    />
+  </mat-form-field>
+  <mat-form-field class="w-full">
+    <mat-label>Roles</mat-label>
+    <mat-select
+      multiple
+      (selectionChange)="onselectedRoles($event.value)"
+    >
+      @for (role of roles(); track role) {
+        <mat-option [value]="role.id">{{ role.name }}</mat-option>
+      }
+    </mat-select>
+  </mat-form-field>
+</mat-dialog-content>
+<mat-dialog-actions align="end">
+  <button mat-button (click)="close()">Cancelar</button>
+  <button mat-raised-button color="primary" (click)="save()">Guardar</button>
+</mat-dialog-actions>

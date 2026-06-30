@@ -1,0 +1,72 @@
+/* styles.css */
+
+/* mat-mini-fab */
+.mat-mdc-mini-fab:has([severity="danger"]),
+.mat-mdc-mini-fab[severity="danger"] {
+  --mdc-fab-small-container-color:   #e53935;
+  --mdc-fab-small-icon-color:        #ffffff;
+  --mat-fab-small-state-layer-color: #ffffff;
+}
+
+.mat-mdc-mini-fab:has([severity="success"]),
+.mat-mdc-mini-fab[severity="success"] {
+  --mdc-fab-small-container-color:   #43a047;
+  --mdc-fab-small-icon-color:        #ffffff;
+  --mat-fab-small-state-layer-color: #ffffff;
+}
+
+.mat-mdc-mini-fab:has([severity="info"]),
+.mat-mdc-mini-fab[severity="info"] {
+  --mdc-fab-small-container-color:   #1e88e5;
+  --mdc-fab-small-icon-color:        #ffffff;
+  --mat-fab-small-state-layer-color: #ffffff;
+}
+
+.mat-mdc-mini-fab:has([severity="warning"]),
+.mat-mdc-mini-fab[severity="warning"] {
+  --mdc-fab-small-container-color:   #fb8c00;
+  --mdc-fab-small-icon-color:        #ffffff;
+  --mat-fab-small-state-layer-color: #ffffff;
+}
+
+/* mat-flat-button */
+.mat-mdc-unelevated-button[severity="danger"] {
+  --mdc-filled-button-container-color:  #e53935;
+  --mdc-filled-button-label-text-color: #ffffff;
+}
+
+.mat-mdc-unelevated-button[severity="success"] {
+  --mdc-filled-button-container-color:  #43a047;
+  --mdc-filled-button-label-text-color: #ffffff;
+}
+
+.mat-mdc-unelevated-button[severity="info"] {
+  --mdc-filled-button-container-color:  #1e88e5;
+  --mdc-filled-button-label-text-color: #ffffff;
+}
+
+.mat-mdc-unelevated-button[severity="warning"] {
+  --mdc-filled-button-container-color:  #fb8c00;
+  --mdc-filled-button-label-text-color: #ffffff;
+}
+
+/* mat-stroked-button */
+.mat-mdc-outlined-button[severity="danger"] {
+  --mdc-outlined-button-label-text-color: #e53935;
+  --mdc-outlined-button-outline-color:    #e53935;
+}
+
+.mat-mdc-outlined-button[severity="success"] {
+  --mdc-outlined-button-label-text-color: #43a047;
+  --mdc-outlined-button-outline-color:    #43a047;
+}
+
+.mat-mdc-outlined-button[severity="info"] {
+  --mdc-outlined-button-label-text-color: #1e88e5;
+  --mdc-outlined-button-outline-color:    #1e88e5;
+}
+
+.mat-mdc-outlined-button[severity="warning"] {
+  --mdc-outlined-button-label-text-color: #fb8c00;
+  --mdc-outlined-button-outline-color:    #fb8c00;
+}

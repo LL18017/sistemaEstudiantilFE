@@ -1,7 +1,12 @@
 import { HttpInterceptorFn } from '@angular/common/http';
+import { inject } from '@angular/core';
+import { AuthService } from '../service/auth/auth.service';
 
 export const authInterceptor: HttpInterceptorFn = (req, next) => {
-  const token = localStorage.getItem('token');
+  const authservice=inject(AuthService)
+  const token =authservice.token();
+  console.log(token);
+  
   const url = 'http://localhost:8080';
   const cloned = req.clone({
     setHeaders: {

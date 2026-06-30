@@ -40,7 +40,6 @@ export class Login {
     private authService: AuthService,
     private sessionService: SessionService,
     private fb: FormBuilder,
-    private routes: Router
   ) {
     this.loginForm = this.fb.group({
       email: ['', [Validators.required, Validators.email]],
@@ -51,7 +50,6 @@ export class Login {
   loggin() {
     this.authService.login(this.loginForm.value).subscribe({
       next: (res) => {
-        this.sessionService.setSession(res);
         this.sessionService.redirectByRole();
       },
       error: (err) => {

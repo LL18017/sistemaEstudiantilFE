@@ -21,6 +21,12 @@ export const ADMIN_ROUTES: Route[] = [
         .then(m => m.Configuracion),
   },
   {
+    path: 'user',
+    loadComponent: () =>
+      import('../features/user/user/user')
+        .then(m => m.User),
+  },
+  {
     path: 'facultades',
     loadComponent: () =>
       import('../features/facultad/facultad')

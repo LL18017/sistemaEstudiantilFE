@@ -1,0 +1,60 @@
+@use '@angular/material' as mat;
+
+@include mat.core();
+
+/* Tema claro */
+html {
+  @include mat.theme((
+    color: (
+      theme-type: light,
+      primary: mat.$azure-palette,
+      tertiary: mat.$blue-palette,
+    ),
+    typography: Roboto,
+    density: 0,
+  ));
+}
+
+/* Tema oscuro */
+html.dark-theme {
+  @include mat.theme((
+    color: (
+      theme-type: dark,
+      primary: mat.$azure-palette,
+      tertiary: mat.$cyan-palette,
+    ),
+    typography: Roboto,
+    density: 0,
+  ));
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: Roboto, "Helvetica Neue", sans-serif;
+  background-color: var(--mat-sys-surface);
+  color: var(--mat-sys-on-surface);
+}
+
+:root {
+  // ── Colores semánticos propios ──────────────────────────────────────
+  --color-danger:       #e53935;
+  --color-danger-light: #ffebee;
+  --color-danger-text:  #ffffff;
+
+  --color-success:       #43a047;
+  --color-success-light: #e8f5e9;
+  --color-success-text:  #ffffff;
+
+  --color-info:       #1e88e5;
+  --color-info-light: #e3f2fd;
+  --color-info-text:  #ffffff;
+
+  --color-warning:       #fb8c00;
+  --color-warning-light: #fff3e0;
+  --color-warning-text:  #ffffff;
+}
